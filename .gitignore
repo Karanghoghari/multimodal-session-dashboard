@@ -8,6 +8,7 @@ SIM01/
 __pycache__/
 *.py[cod]
 .venv/
+.ipynb_checkpoints/
 
 # os
 .DS_Store
