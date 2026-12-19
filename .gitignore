@@ -1,0 +1,14 @@
+# generated dataset - 110 MB, past GitHub's file limit
+SIM01/
+
+# generated output
+*.pdf
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+
+# os
+.DS_Store
+Thumbs.db
